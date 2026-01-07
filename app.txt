@@ -7,3 +7,5 @@ chirik na vetke
 neponyatno
 test vetki
 Что будет если писать в мастер после ребэйза
+Продолжение ветки кубер
+
